@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NeonPulse Metronome</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>NEON<span class="highlight">PULSE</span></h1>
+        </header>
+
+        <section class="visualizer-container">
+            <div class="visualizer-ring" id="visualizer">
+                <div class="beat-indicator"></div>
+            </div>
+        </section>
+
+        <section class="controls-container">
+            <div class="bpm-display">
+                <span id="bpm-value">120</span>
+                <span class="bpm-label">BPM</span>
+            </div>
+
+            <div class="slider-container">
+                <button class="adjust-btn" id="bpm-decrease">-</button>
+                <input type="range" id="bpm-slider" min="40" max="240" value="120">
+                <button class="adjust-btn" id="bpm-increase">+</button>
+            </div>
+
+            <div class="main-action">
+                <button id="play-btn" class="play-btn">
+                    <span class="icon-play">▶</span>
+                </button>
+            </div>
+
+            <div class="settings-row">
+                <button class="toggle-btn" id="sound-mode-btn" data-mode="classic">
+                    <span class="label">SOUND</span>
+                    <span class="value">CLASSIC</span>
+                </button>
+                
+                <!-- Placeholder for future feature -->
+                 <button class="toggle-btn" id="tap-tempo-btn">
+                    <span class="label">TAP</span>
+                    <span class="value">TEMPO</span>
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/audio-engine.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
